@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Personal Finance Dashboard</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>💰 Personal Finance Dashboard</h1>
+  <p>Track • Analyze • Improve</p>
+</header>
+
+<section class="card">
+  <h2>Add Transaction</h2>
+  <input type="number" id="income" placeholder="Income">
+  <input type="number" id="expense" placeholder="Expense">
+  <button onclick="addTransaction()">Add</button>
+</section>
+
+<section class="card">
+  <h2>Summary</h2>
+  <p>Total Income: <span id="totalIncome">0</span></p>
+  <p>Total Expense: <span id="totalExpense">0</span></p>
+  <h3>Balance: <span id="balance">0</span></h3>
+</section>
+
+<section class="card">
+  <h2>Expense History</h2>
+  <ul id="history"></ul>
+</section>
+
+<button class="sound" onclick="playSound()">🔊 Click Sound</button>
+
+<audio id="clickSound">
+  <source src="https://www.soundjay.com/buttons/sounds/button-3.mp3" type="audio/mpeg">
+</audio>
+
+<script src="script.js"></script>
+</body>
+</html>

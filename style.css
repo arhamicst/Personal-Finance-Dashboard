@@ -1,0 +1,64 @@
+body{
+margin:0;
+font-family:Segoe UI, sans-serif;
+background:#f4f7fb;
+}
+
+header{
+background:linear-gradient(to right,#4facfe,#00f2fe);
+color:white;
+padding:25px;
+text-align:center;
+}
+
+.card{
+background:white;
+margin:20px auto;
+padding:20px;
+width:90%;
+max-width:420px;
+border-radius:14px;
+box-shadow:0 6px 16px rgba(0,0,0,0.15);
+animation:fadeIn 1s ease;
+}
+
+input, button{
+width:90%;
+padding:10px;
+margin:6px;
+border-radius:6px;
+border:1px solid #ccc;
+}
+
+button{
+background:#4facfe;
+color:white;
+border:none;
+cursor:pointer;
+}
+
+button:hover{
+background:#00c6fb;
+}
+
+.sound{
+display:block;
+margin:20px auto;
+}
+
+ul{
+list-style:none;
+padding:0;
+}
+
+li{
+background:#eef3f9;
+margin:5px;
+padding:8px;
+border-radius:6px;
+}
+
+@keyframes fadeIn{
+from{opacity:0;transform:translateY(20px);}
+to{opacity:1;transform:translateY(0);}
+}
